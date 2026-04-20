@@ -5,7 +5,6 @@ import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import net.runelite.api.gameval.ItemID;
 
-@RequiredArgsConstructor
 @Getter
 public enum Produce
 {
