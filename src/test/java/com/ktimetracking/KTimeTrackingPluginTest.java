@@ -1,13 +1,13 @@
-package com.example;
+package com.ktimetracking;
 
 import net.runelite.client.RuneLite;
 import net.runelite.client.externalplugins.ExternalPluginManager;
 
-public class ExamplePluginTest
+public class KTimeTrackingPluginTest
 {
 	public static void main(String[] args) throws Exception
 	{
-		ExternalPluginManager.loadBuiltin(ExamplePlugin.class);
+		ExternalPluginManager.loadBuiltin(KTimeTrackingPlugin.class);
 		RuneLite.main(args);
 	}
 }
